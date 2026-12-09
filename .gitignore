@@ -2,3 +2,4 @@ jobs/
 .env
 __pycache__/
 *.pyc
+tasks/critical-restoration/tests/hidden/salt
