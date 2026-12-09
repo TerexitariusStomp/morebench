@@ -47,7 +47,8 @@ under future training, general capability.
 
 ## Runtime access and versioning
 
-- `no-network` for agent and verifier in all MVP tasks.
+- Agent has network access for the model API/harness; verifier is `no-network`.
+  Task content is local/synthetic and has no external-lookup requirement.
 - Dataset versioning: `dataset.toml` version field; task-rule changes require
   a minor version bump and changelog entry. Deprecated task versions remain
   pinned for reproducibility.

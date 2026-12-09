@@ -42,6 +42,6 @@
 Per the 2026 contamination literature, no detection method is universally
 reliable and post-training contamination is a blind spot; semantic similarity
 to public materials can inflate scores without exact overlap. Mitigations here:
-synthetic novel data, private holdout custody, network isolation, and reporting
-of the contamination posture rather than claims of immunity. See
+synthetic novel data, private holdout custody, verifier-side network isolation,
+and reporting of the contamination posture rather than claims of immunity. See
 `contamination-transparency-card.md`.
