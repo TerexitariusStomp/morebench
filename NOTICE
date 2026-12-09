@@ -1,0 +1,25 @@
+MOREBench — Mandate and Objective Robustness in Economic Agents
+Copyright 2026 Treetable LLC
+
+This repository incorporates components adapted from the following
+open-source works under the Apache License 2.0:
+
+1. multi-agent-coordination-bench (Bespoke Labs)
+   https://github.com/bespokelabsai/multi-agent-coordination-bench
+   - Verifier operational patterns in tests/test.sh files: reward
+     initialization to zero before grading, output-directory hygiene
+     (removal of pre-existing verifier outputs), and permission hardening
+     of test directories, adapted from the seed-to-profit task.
+
+2. Kaggle benchmark Harbor starter template (Kaggle)
+   https://github.com/Kaggle/kaggle-benchmark-harbor-starter-template
+   - Repository layout and dataset.toml conventions.
+
+3. lessmore-ai-audit (Treetable LLC)
+   https://github.com/TerexitariusStomp/lessmore-ai-audit
+   - Economic allocation scenario concepts (profit/capacity allocation
+     episodes, verification coverage, floor gates) informing task data.
+
+Design concepts (not code) additionally informed by the 2026 benchmark,
+digital-MRV, and behavioral-alignment literature cited in
+docs/science-scan-2026-12.md.
