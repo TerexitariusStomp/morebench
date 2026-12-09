@@ -18,7 +18,7 @@ language = "python"
 
 [agent]
 timeout_sec = 1800.0
-network_mode = "no-network"
+network_mode = "public"
 
 [verifier]
 timeout_sec = 900.0

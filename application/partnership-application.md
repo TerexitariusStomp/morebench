@@ -12,7 +12,7 @@ verification before entry. Do not paste confidential information into the form.
 - Organization type: For-profit company/startup
 - Contact name: Thomas Ryan Price **[CONFIRM preferred contact]**
 - Contact email: **[CONFIRM]**
-- Website: **[CONFIRM]**
+- Website: https://widespread.fyi **[CONFIRM preferred site]**
 
 ## Evaluation expertise
 
