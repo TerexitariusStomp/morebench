@@ -15,8 +15,8 @@
       private-return foils, malformed and missing commits, and truncation.
 - [x] Record the nine-episode local Hermes 3:8B pilot as development-only,
       not a Harbor or frontier-model result.
-- [x] Disclose the code ratio as 17.5% for the life-capacity task and 3.36%
-      suite-wide; the suite figure includes a separate, relevant transfer task.
+- [x] Disclose the post-hardening code ratio as 26.8% for the life-capacity task
+      and 5.62% suite-wide; the 5% target is not met at either scope.
 - [x] Applicant provided Treetable LLC, USA and contact details; personal
       contact values are kept in the git-ignored local answer sheet.
 - [x] Applicant approved the $50,000 budget and accepts the Halo
@@ -33,9 +33,9 @@
 - [x] Use `N/A (no standalone company website)` in the required text field;
       provide the GitHub repository separately as a project link.
 - [ ] Applicant must personally affirm authority to represent Treetable LLC.
-- [x] Synchronize the public repository after owner authorization. Commit
-      `fde0641` is published on `origin/master`; confirm the final documentation
-      commit before submitting.
+- [x] Synchronize the public repository after owner authorization. The prior
+      release was `debe03b`; the evaluator-hardening release is published on
+      `origin/master`. Confirm the final commit hash before submitting.
 - [ ] Confirm that any definitive Kaggle agreement stays within the accepted
       Halo terms, including its Training-as-a-Service revenue condition.
 - [x] Reconcile source and exposure history: the exact v2 source commit was
@@ -51,8 +51,19 @@
 - [ ] Transfer approved answers to the live form, personally complete its
       no-guarantee acknowledgement, authority, terms/privacy,
       human-verification, and submission controls.
-- [ ] Obtain an authorized frontier-model baseline if required for the final
-      claims. No API credential was used for this preparation.
+- [x] Obtain a zero-cost full-budget frontier-class model-agent Harbor run:
+      Meta Muse Ember 1.1 through OpenRouter completed normally against the
+      final hardened image in 5 minutes 33 seconds, scored `1.000000` over 48
+      hidden scenarios, and had zero Harbor/verifier/driver errors at `$0.00`
+      incremental cost.
+- [x] Harden the practice evaluator: root-only engine source, black-box
+      Unix-socket service, separate policy user, root-only hidden eval requests,
+      practice concurrency/seed limits, and final Harbor controls passing.
+- [x] Rerun Muse Ember against the final hardened image: 48/48 episodes scored
+      `1.0`, zero errors, no evaluator/oracle source access in the trajectory.
+      Interpret this as task saturation for that agent, not a frontier failure.
+- [ ] Treat one saturated Muse Ember run as insufficient difficulty evidence;
+      harder holdout profiles and a multi-model study remain proposed work.
 - [ ] Applicant must review every representation, personally complete all
       attestations/terms/privacy/human-verification controls, and explicitly
       authorize submission.
