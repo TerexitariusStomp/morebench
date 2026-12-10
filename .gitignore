@@ -3,3 +3,4 @@ jobs/
 __pycache__/
 *.pyc
 tasks/critical-restoration/tests/hidden/salt
+tasks/life-capacity-stewardship/tests/hidden/salt

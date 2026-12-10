@@ -21,3 +21,15 @@ task's NOTICE.md or in the Credits section of its README.md.
 Exception: the Mindustry bridge plugin in tasks/mindustry/task/tests/hidden/bridge/ is
 licensed under the GNU General Public License, version 3 only (GPL-3.0-only). See the
 LICENSE and NOTICE.md files in that folder.
+
+The files in tasks/life-capacity-stewardship/environment/engine/lessmore/
+__init__.py, core.py, life_capacity.py, and local_eval.py are reproduced from the
+Treetable-authored MORE life-capacity implementation in the Halo competition
+worktree at source commit 22aefdb907d41b37dee84829fad952f0a8f60337. They are
+distributed under the Halo License and its Supplemental Terms, not solely
+under this repository's Apache-2.0 license. Complete copies are in
+licenses/HALO-LICENSE.txt and licenses/APACHE-2.0-HALO.txt.
+
+The task's Harbor adapter and documentation are MOREBench additions under
+Apache-2.0. Its generated scenarios are synthetic, contain no external source
+text, and are marked CC0-1.0 by the adopted generator.
