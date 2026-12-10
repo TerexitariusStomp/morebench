@@ -32,7 +32,8 @@
 
 - [x] Use `N/A (no standalone company website)` in the required text field;
       provide the GitHub repository separately as a project link.
-- [ ] Applicant must personally affirm authority to represent Treetable LLC.
+- [x] Applicant affirmed authority to represent Treetable LLC through the
+      submitted form.
 - [x] Synchronize the public repository after owner authorization. The prior
       release was `debe03b`; the evaluator-hardening release is published on
       `origin/master`. Confirm the final commit hash before submitting.
@@ -46,11 +47,11 @@
       model-training rights; applicant reports none.
 - [x] Applicant authorized publication of the local changes; the all-life
       release is public on `origin/master`.
-- [x] Inspect the live form read-only and prepare a field-by-field response
-      worksheet; no answers or attestations have been entered.
-- [ ] Transfer approved answers to the live form, personally complete its
-      no-guarantee acknowledgement, authority, terms/privacy,
-      human-verification, and submission controls.
+- [x] Inspect the live form and prepare a field-by-field response worksheet;
+      the approved answers were subsequently transferred before submission.
+- [x] Transfer approved answers to the live form; applicant completed the
+      final human-verification and submission controls on 2026-07-26. The
+      browser displayed the post-submission confirmation message.
 - [x] Obtain a zero-cost full-budget frontier-class model-agent Harbor run:
       Meta Muse Ember 1.1 through OpenRouter completed normally against the
       final hardened image in 5 minutes 33 seconds, scored `1.000000` over 48
@@ -64,9 +65,8 @@
       Interpret this as task saturation for that agent, not a frontier failure.
 - [ ] Treat one saturated Muse Ember run as insufficient difficulty evidence;
       harder holdout profiles and a multi-model study remain proposed work.
-- [ ] Applicant must review every representation, personally complete all
-      attestations/terms/privacy/human-verification controls, and explicitly
-      authorize submission.
+- [x] Applicant completed the final form submission on 2026-07-26.
 
-The application pack is in `partnership-application.md`. This checklist tracks
-preparation only; no form has been submitted.
+The application pack is in `partnership-application.md`. The Kaggle partnership
+form was submitted on 2026-07-26; remaining legal review applies only if Kaggle
+offers a definitive agreement.

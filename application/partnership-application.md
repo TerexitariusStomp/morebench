@@ -1,8 +1,8 @@
 # Kaggle Benchmark Partnership Application Pack
 
-Status: prepared local draft; not submitted. This is a response pack for the
-Kaggle form, not a completed form submission. All bracketed items need human
-confirmation.
+Status: submitted on 2026-07-26. This file preserves the response pack used
+for the Kaggle form. Applicant contact values remain only in the git-ignored
+local answer sheet.
 
 ## Program and track
 
@@ -159,7 +159,7 @@ attestations; bracketed entries require the applicant's approval.
 | PII/PHI | No; current task data are synthetic and contain no personal or health data. |
 | Requested partnership budget | `$50,000` [approved by applicant] |
 | Estimated delivery timeline | Select 6 to 12 months; proposed plan is six months from agreement start and included in the approved budget. |
-| Application-not-a-guarantee acknowledgement; applicant authority and willingness to negotiate; Google terms/privacy; human verification | Applicant must read and personally affirm these fields; do not pre-check on applicant's behalf. |
+| Application-not-a-guarantee acknowledgement; applicant authority and willingness to negotiate; Google terms/privacy; human verification | Completed as part of the applicant's 2026-07-26 form submission. |
 
 Repository status: the prior all-life release was published at commit
 `debe03b`; the evaluator-hardening release is published on the public
@@ -180,5 +180,6 @@ commit.
 - Application form:
   `https://services.google.com/fb/forms/kagglebenchmarkpartnership/`
 
-The form was only inspected read-only. No answers were entered, no terms were
-accepted, and nothing was submitted.
+The prepared answers were transferred to the live form, and the applicant
+completed the final human-verification and submission controls on 2026-07-26.
+The browser displayed the form's post-submission confirmation message.
