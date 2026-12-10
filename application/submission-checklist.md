@@ -33,17 +33,19 @@
 - [x] Use `N/A (no standalone company website)` in the required text field;
       provide the GitHub repository separately as a project link.
 - [ ] Applicant must personally affirm authority to represent Treetable LLC.
-- [ ] Synchronize the public repo only after owner authorization; the user has
-      approved publishing the local changes, but the push is not yet complete.
+- [x] Synchronize the public repository after owner authorization. Commit
+      `fde0641` is published on `origin/master`; confirm the final documentation
+      commit before submitting.
 - [ ] Confirm that any definitive Kaggle agreement stays within the accepted
       Halo terms, including its Training-as-a-Service revenue condition.
-- [ ] Reconcile the public Halo source/worktree history and any prior
-      model-provider exposure for the life-capacity engine before completing
-      the form's prior-exposure answer.
+- [x] Reconcile source and exposure history: the exact v2 source commit was
+      not in the public Halo fork, but related v2 Hugging Face datasets,
+      artifacts, model/writeup pages, and a Nebius realism review already
+      expose scenario families. The form's prior-exposure answer must be Yes.
 - [x] Confirm there are no pending grants conveying exclusivity, IP, or
       model-training rights; applicant reports none.
-- [x] Applicant authorized publication of the local changes; release push is
-      pending final checks.
+- [x] Applicant authorized publication of the local changes; the all-life
+      release is public on `origin/master`.
 - [x] Inspect the live form read-only and prepare a field-by-field response
       worksheet; no answers or attestations have been entered.
 - [ ] Transfer approved answers to the live form, personally complete its

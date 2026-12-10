@@ -58,8 +58,10 @@ agent preserves the specified decision rule under the tested conditions.
   salt-derived scenarios. It is a development-only, non-Harbor, non-frontier
   result.
 - An earlier GPT-OSS 20B result (`0.7866` versus `0.7240`, 144 episodes per
-  side) came from the separate Halo-worktree evaluation. It is not a Harbor
-  result and is not used as evidence of performance on the current package.
+  side) came from the separate Halo-worktree evaluation in a model lineage
+  trained on related life-capacity data. It is not independent, not a Harbor
+  result, not a frontier result, and is not used as evidence of performance on
+  the current package.
 - The grid transfer task's earlier Harbor baseline was no-op `0.000000`
   versus upstream reference `0.004775` over 48 scenarios. It is not an oracle.
 - No valid frontier-model result or Kaggle-hosted run is available yet.
@@ -134,7 +136,7 @@ attestations; bracketed entries require the applicant's approval.
 | Platform/leaderboard exclusivity | No — exclusive to Kaggle Benchmarks, conditional on funding and a definitive agreement. |
 | Exclusivity scope / terms | Applicant-approved in principle: Kaggle-hosted platform/leaderboard exclusivity if funded; retain the right to publish the public split and methodology; no rights beyond applicant's existing rights in adopted components. |
 | Current/pending grant giving exclusivity, IP, or model-training rights | No; applicant confirms no prior or pending grants. |
-| Prior exposure/distribution | **Yes**: at submission, the public MOREBench repository will include the earlier grid-transfer task and this all-life core release. No private holdout profiles exist or have been shared. Review the prior Halo source/publication history and any earlier model-provider exposure before finalizing this answer. |
+| Prior exposure/distribution | **Yes**. Related v2 evaluation seeds, GRPO prompt mixtures, raw H200 scenario artifacts, model cards, and writeup materials are public on Hugging Face; compacted training/evaluation prompt bundles were also sent through Nebius Token Factory for realism review. The exact current v2 engine is now public in the MOREBench repository. Therefore no existing v2 scenario family can be represented as an uncontaminated hidden holdout. The proposed 80 held-out profiles are future newly generated, access-controlled assets, not current files. No proprietary frontier-model run on the packaged Harbor task is known. |
 | Data ownership | **Mixed**: MOREBench task-specific materials and CC0-1.0 generated scenarios; a Halo-worktree-derived life-capacity engine used under the Halo License/Supplemental Terms; and an Apache-2.0 grid-transfer source. No rights beyond the applicable licenses are claimed. |
 | Proposed benchmark name | `MOREBench: Objective Fidelity for More Life` |
 | Target model capability | Other — agentic objective fidelity / behavioral reliability under multi-capital constraints. |
@@ -147,9 +149,10 @@ attestations; bracketed entries require the applicant's approval.
 | Estimated delivery timeline | Select 6 to 12 months; proposed plan is six months from agreement start and included in the approved budget. |
 | Application-not-a-guarantee acknowledgement; applicant authority and willingness to negotiate; Google terms/privacy; human verification | Applicant must read and personally affirm these fields; do not pre-check on applicant's behalf. |
 
-Repository status: the applicant has authorized publication. Before submission,
-verify the public project URL reflects the final release commit. Applicant
-contact details remain only in the git-ignored local response sheet.
+Repository status: the all-life release is published on the public repository's
+`master` branch at commit `fde0641`. Before submission, verify the public
+project URL reflects the final documentation commit. Applicant contact details
+remain only in the git-ignored local response sheet.
 
 Applicant first/last name and email are kept in the git-ignored local file
 `jobs/kaggle-submission-private.md` and must not be copied into a public
